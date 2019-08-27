@@ -3,6 +3,6 @@
 * latest app version from master branch
 
 Running container is as simple as
-`sudo docker-compose build && sudo docker-compose up`
+`sudo docker-compose build && sudo docker-compose up` inside of project folder
 
-You may also need to edit `docker-compose.yaml` file to change` DATABASE_URL` to meet your needs.
+You may also need to edit `docker-compose.yaml` file to make `DATABASE_URL` meet your needs.
