@@ -1,5 +1,4 @@
-# Installation
-## Requirements:
+### Requirements:
 * docker-compose
 * latest app version from master branch
 
